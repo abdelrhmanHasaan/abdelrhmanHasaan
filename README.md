@@ -4,7 +4,7 @@ AI engineer in Giza, Egypt. Arabic document and speech tooling, agent pipelines,
 
 [abdelrhman14hassan@gmail.com](mailto:abdelrhman14hassan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abdelrhman-ai/)
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+<img src="assets/rule.svg" alt="" width="100%"/>
 
 ## Selected work
 
@@ -24,17 +24,19 @@ AI engineer in Giza, Egypt. Arabic document and speech tooling, agent pipelines,
 
 **[ResearchMultiAgentSystem](https://github.com/abdelrhmanHasaan/ResearchMultiAgentSystem)** — a five-agent research pipeline: plan, scrape, index, draft, then a critic that can reject the draft and force a rewrite, ending in a PDF with its sources. 65 tests with no network and no API key. A measured run took 13 s and cost $0, and the report says on its first page that the critic did not run.
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+<img src="assets/rule.svg" alt="" width="100%"/>
 
 ## Experience
 
 **AI Engineer, freelance** — self-employed, Cairo (remote) · Feb 2024 – present
+
 Production LLM, RAG and agentic systems for clients in healthcare, travel, education and SaaS, from requirements to release. Multi-agent workflows on LangGraph and LangChain, retrieval over ChromaDB, FAISS and Pinecone, local 4-bit models where cost or latency mattered, and FastAPI services on Postgres and Redis.
 
 **LLM Engineer, Product MasterZ** — Egypt (remote, contract) · Apr 2023 – Dec 2023
+
 Trained and adapted specialised LLMs for internal domains: curated the datasets, ran LoRA fine-tuning and prompt optimisation, evaluated the outputs, and integrated the models into the company backend over REST.
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+<img src="assets/rule.svg" alt="" width="100%"/>
 
 ## Also on this account
 
