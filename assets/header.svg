@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img" aria-label="Abdelrhman Hassan - I build systems where the model has to be right, or say it does not know. Python, FastAPI, Postgres, TypeScript, React, local models.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0b1020"><animate attributeName="stop-color" values="#0b1020;#101a33;#0b1020" dur="18s" repeatCount="indefinite"/></stop>
+<stop offset="1" stop-color="#101828"><animate attributeName="stop-color" values="#101828;#141033;#101828" dur="18s" repeatCount="indefinite"/></stop>
+</linearGradient>
+<linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#e2e8f0"/><stop offset=".45" stop-color="#38bdf8"/><stop offset=".75" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+</linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+<stop offset=".5" stop-color="#ffffff" stop-opacity=".5"/>
+<stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#38bdf8" stop-opacity="0"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#a78bfa" stop-opacity=".30"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+<clipPath id="frame"><rect width="1000" height="200" rx="18"/></clipPath>
+<clipPath id="type"><rect x="48" y="110" width="784" height="34"><animate attributeName="width" values="0;784" dur="3.2s" begin="0.4s" fill="freeze"/></rect></clipPath>
+<clipPath id="nameclip"><rect x="40" y="44" width="560" height="60"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="200" fill="url(#bg)"/>
+<circle cx="120" cy="40" r="180" fill="url(#glow)"><animate attributeName="cx" values="120;760;120" dur="22s" repeatCount="indefinite"/></circle>
+<circle cx="900" cy="180" r="150" fill="#38bdf8" opacity=".07"><animate attributeName="cy" values="180;60;180" dur="26s" repeatCount="indefinite"/></circle>
+
+<text x="48" y="92" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing=".4" fill="url(#name)">Abdelrhman Hassan</text>
+<g clip-path="url(#nameclip)" opacity=".85">
+<rect x="-320" y="44" width="220" height="60" fill="url(#shine)"><animate attributeName="x" values="-320;640" dur="7s" begin="2.6s" repeatCount="indefinite"/></rect>
+</g>
+
+<g clip-path="url(#type)">
+<text x="48" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#cbd5e1">I build systems where the model has to be right, or say it does not know.</text>
+</g>
+<rect x="48" y="118" width="2" height="21" fill="#a78bfa" opacity="0">
+<animate attributeName="x" values="48;832" dur="3.2s" begin="0.4s" fill="freeze"/>
+<animate attributeName="opacity" values="1;1;0" keyTimes="0;0.95;1" dur="3.4s" begin="0.4s" fill="freeze"/>
+</rect>
+
+<text x="48" y="172" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8b98ad" letter-spacing=".4">Python · FastAPI · Postgres · TypeScript · React · local models<animate attributeName="opacity" values="0;1" dur="1s" begin="3.4s" fill="freeze"/></text>
+
+<rect x="0" y="197" width="1000" height="3" fill="url(#rule)" opacity=".9">
+<animate attributeName="opacity" values=".35;.95;.35" dur="6s" repeatCount="indefinite"/>
+</rect>
+</g>
+</svg>

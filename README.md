@@ -1,8 +1,10 @@
-# Abdelrhman Hassan
+<p align="center"><img src="assets/header.svg" alt="Abdelrhman Hassan - I build systems where the model has to be right, or say it does not know. Python, FastAPI, Postgres, TypeScript, React, local models." width="100%"/></p>
 
-AI engineer in Giza, Egypt. I build systems where the model has to be right or say it does not know: Arabic document and speech tooling, agent pipelines, and the tests that show where each one breaks. Python with FastAPI and Postgres, TypeScript and React, local models where a cloud call is not needed.
+AI engineer in Giza, Egypt. Arabic document and speech tooling, agent pipelines, and the tests that show where each one breaks. Python with FastAPI and Postgres, TypeScript and React, local models where a cloud call is not needed.
 
 [abdelrhman14hassan@gmail.com](mailto:abdelrhman14hassan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abdelrhman-ai/)
+
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## Selected work
 
@@ -21,6 +23,18 @@ AI engineer in Giza, Egypt. I build systems where the model has to be right or s
 **[SchemaForge.v2](https://github.com/abdelrhmanHasaan/SchemaForge.v2)** — a visual PostgreSQL designer. Draw the ERD, describe a change in plain English, review the AI's proposals as action cards, then deploy idempotent DDL in a single transaction. 53 backend tests and 10 Playwright browser tests, checked against a real PostgreSQL 16.2.
 
 **[ResearchMultiAgentSystem](https://github.com/abdelrhmanHasaan/ResearchMultiAgentSystem)** — a five-agent research pipeline: plan, scrape, index, draft, then a critic that can reject the draft and force a rewrite, ending in a PDF with its sources. 65 tests with no network and no API key. A measured run took 13 s and cost $0, and the report says on its first page that the critic did not run.
+
+<img src="assets/divider.svg" alt="" width="100%"/>
+
+## Experience
+
+**AI Engineer, freelance** — self-employed, Cairo (remote) · Feb 2024 – present
+Production LLM, RAG and agentic systems for clients in healthcare, travel, education and SaaS, from requirements to release. Multi-agent workflows on LangGraph and LangChain, retrieval over ChromaDB, FAISS and Pinecone, local 4-bit models where cost or latency mattered, and FastAPI services on Postgres and Redis.
+
+**LLM Engineer, Product MasterZ** — Egypt (remote, contract) · Apr 2023 – Dec 2023
+Trained and adapted specialised LLMs for internal domains: curated the datasets, ran LoRA fine-tuning and prompt optimisation, evaluated the outputs, and integrated the models into the company backend over REST.
+
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## Also on this account
 
